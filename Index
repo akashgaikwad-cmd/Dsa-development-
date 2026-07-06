@@ -1,0 +1,289 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSA & Development Daily Routine</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef3f8;
+    padding:30px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#1565c0;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f7f7f7;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+.goal{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.box{
+    background:#e3f2fd;
+    padding:18px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    margin-top:30px;
+    color:#555;
+    font-size:15px;
+}
+
+@media(max-width:700px){
+    table{
+        font-size:14px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>📚 DSA & Development Daily Routine</h1>
+<p class="subtitle">
+Placement Preparation Plan (10–11 Hours Daily)
+</p>
+
+<div class="card">
+
+<h2>🕒 Daily Schedule</h2>
+
+<table>
+
+<tr>
+<th>Time</th>
+<th>Task</th>
+</tr>
+
+<tr>
+<td>6:30 AM</td>
+<td>Wake up, Freshen Up, Drink Water</td>
+</tr>
+
+<tr>
+<td>6:45 – 7:15 AM</td>
+<td>Exercise / Walk / Stretching</td>
+</tr>
+
+<tr>
+<td>7:15 – 7:45 AM</td>
+<td>Breakfast</td>
+</tr>
+
+<tr>
+<td>8:00 – 10:00 AM</td>
+<td>📖 Learn DSA Concept</td>
+</tr>
+
+<tr>
+<td>10:00 – 10:15 AM</td>
+<td>Short Break</td>
+</tr>
+
+<tr>
+<td>10:15 – 11:45 AM</td>
+<td>💻 Solve 3–4 DSA Problems</td>
+</tr>
+
+<tr>
+<td>11:45 – 12:15 PM</td>
+<td>Revise Today's Concepts & Notes</td>
+</tr>
+
+<tr>
+<td>12:15 – 1:00 PM</td>
+<td>Lunch</td>
+</tr>
+
+<tr>
+<td>1:00 – 3:30 PM</td>
+<td>🚀 Development (Flutter / Android / Projects)</td>
+</tr>
+
+<tr>
+<td>3:30 – 4:00 PM</td>
+<td>Tea / Break</td>
+</tr>
+
+<tr>
+<td>4:00 – 6:00 PM</td>
+<td>Continue Development (Firebase, APIs, UI, Features)</td>
+</tr>
+
+<tr>
+<td>6:00 – 6:30 PM</td>
+<td>Walk / Refresh</td>
+</tr>
+
+<tr>
+<td>6:30 – 8:00 PM</td>
+<td>Contest / DSA Revision / Interview Questions</td>
+</tr>
+
+<tr>
+<td>8:00 – 8:30 PM</td>
+<td>Dinner</td>
+</tr>
+
+<tr>
+<td>8:30 – 9:30 PM</td>
+<td>CS Fundamentals (OOP, DBMS, OS, CN) / Resume / LinkedIn</td>
+</tr>
+
+<tr>
+<td>9:30 – 10:00 PM</td>
+<td>Plan Tomorrow + Revision</td>
+</tr>
+
+<tr>
+<td>10:30 PM</td>
+<td>😴 Sleep</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>✅ Daily DSA Target</h2>
+
+<ul>
+<li>Study <b>1 DSA Topic</b></li>
+<li>Solve <b>4–6 Problems</b></li>
+<li>2 Easy Questions</li>
+<li>2 Medium Questions</li>
+<li>1 Hard Question (Optional)</li>
+<li>30 Minutes Revision</li>
+<li>15 Minutes Mistake Analysis</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🚀 Daily Development Target</h2>
+
+<ul>
+<li>Build one feature every day</li>
+<li>Commit code to GitHub</li>
+<li>Learn one new concept</li>
+<li>Improve UI or Code Quality</li>
+<li>Practice Firebase / APIs / State Management</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>📅 Weekly Plan</h2>
+
+<ul>
+<li><b>Monday – Friday:</b> DSA + Development</li>
+<li><b>Saturday:</b> LeetCode Contest + Mock Interview + Project Improvements</li>
+<li><b>Sunday:</b> Weekly Revision + Fix Weak Topics + GitHub + LinkedIn + Plan Next Week</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>🎯 6-Month Goal</h2>
+
+<div class="goal">
+
+<div class="box">✅ Solve 500–600 LeetCode Problems</div>
+
+<div class="box">✅ Master Arrays, Trees, Graphs, DP, Greedy & Backtracking</div>
+
+<div class="box">✅ Build 3–5 Production-Level Projects</div>
+
+<div class="box">✅ Complete OOP, DBMS, OS & CN</div>
+
+<div class="box">✅ 2–3 Mock Interviews Every Week</div>
+
+<div class="box">✅ Become Placement Ready</div>
+
+</div>
+
+</div>
+
+<footer>
+Made with ❤️ for Placement Preparation
+</footer>
+
+</div>
+
+</body>
+</html>
+```
